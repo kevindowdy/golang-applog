@@ -1,3 +1,3 @@
-module github.com/kevindowdy/golang-template
+module github.com/kevindowdy/golang-applog
 
-go 1.24
+go 1.23

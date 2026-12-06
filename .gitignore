@@ -35,3 +35,7 @@ go.work.sum
 # .idea/
 # .vscode/
 .DS_Store
+
+# Local log output written by the demo (APPLOG_LOG_DIR=./logs)
+logs/
+*.jsonl
